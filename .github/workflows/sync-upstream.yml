@@ -58,7 +58,7 @@ jobs:
             # -f：上游 .gitignore 会忽略 *_test.go，强制纳入以保持源码快照完整
             git add -A -f
             git commit -m "chore: sync upstream luawei1/cline2api"
-            git push origin upstream-sync
+            git push origin "$GITHUB_REF_NAME"
             echo "✅ upstream updated and pushed"
             gh pr create --base main --head "$GITHUB_REF_NAME" --title "chore: review upstream source update" --body "Automated source snapshot. Merge only after regression checks pass."
           else
