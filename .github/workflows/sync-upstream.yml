@@ -48,7 +48,7 @@ jobs:
           echo "$tag" > upstream/UPSTREAM-TAG.txt
           # Preserve reviewed security overrides when refreshing vendored source.
           cd upstream
-          go get github.com/labstack/echo/v4@v4.16.1 github.com/klauspost/compress@v1.18.7 github.com/wailsapp/wails/v2@v2.13.0
+          go get github.com/labstack/echo/v4@v4.16.3 github.com/klauspost/compress@v1.18.7 github.com/wailsapp/wails/v2@v2.13.0
 
       - name: Commit if changed
         env:
