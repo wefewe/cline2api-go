@@ -54,7 +54,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SYNC_BRANCH: ${{ steps.branch.outputs.name }}
-          SYNC_BRANCH: ${{ steps.branch.outputs.name }}
         run: |
           set -euo pipefail
           if [ -n "$(git status --porcelain)" ]; then
